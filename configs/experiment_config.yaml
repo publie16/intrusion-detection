@@ -1,0 +1,28 @@
+# Experiment Configuration
+
+random_seed: 42
+
+paths:
+  raw_data: "data/raw/NF-ToN-IoT-v3.csv"
+  processed_data: "data/processed/"
+  splits_dir: "data/splits/"
+  models_dir: "models/"
+  metrics_dir: "results/metrics/"
+  plots_dir: "results/plots/"
+  logs_dir: "results/logs/"
+  knowledge_base_dir: "knowledge_base/threat_records/"
+
+data:
+  held_out_attack_family: "scanning" # Entire attack family held out from training, calibration, RAG, and prompts
+  train_ratio: 0.70
+  val_ratio: 0.15
+  test_ratio: 0.15
+
+features:
+  window_sizes_seconds:
+    - 60
+
+thresholds:
+  anomaly_score_threshold: 0.5
+  confidence_threshold: 0.7
+  max_capacity_flows_per_sec: 1000
