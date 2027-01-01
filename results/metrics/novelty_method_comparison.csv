@@ -1,0 +1,49 @@
+method,unseen_family,auroc,recall
+mahalanobis_all_classes (now),Backdoor,0.9852771981844685,0.0
+mahalanobis_benign_only,Backdoor,0.9953387446991784,0.0
+iforest_benign_only,Backdoor,0.9962824297641135,0.09422210442618606
+knn_benign_only,Backdoor,0.9993196354028624,0.9381129075006626
+lightgbm_binary,Backdoor,0.9989011456400743,0.9212165385634773
+lightgbm_binary_windows,Backdoor,0.9174359387423799,0.004505698383249403
+mahalanobis_all_classes (now),ddos,0.28845195149999997,0.0
+mahalanobis_benign_only,ddos,0.9668269837500001,0.0
+iforest_benign_only,ddos,0.9784875122500001,0.0017
+knn_benign_only,ddos,0.9583226443749999,0.06745
+lightgbm_binary,ddos,0.9907861211250001,0.0161
+lightgbm_binary_windows,ddos,0.9188130515,0.0
+mahalanobis_all_classes (now),dos,0.9312746112499999,0.2526
+mahalanobis_benign_only,dos,0.93755386225,0.00015
+iforest_benign_only,dos,0.9541012772499999,0.00015
+knn_benign_only,dos,0.9670222025000001,0.1869
+lightgbm_binary,dos,0.6376471622500001,0.0027
+lightgbm_binary_windows,dos,0.55068721575,0.0118
+mahalanobis_all_classes (now),injection,0.32163088999999995,0.0
+mahalanobis_benign_only,injection,0.94519599625,0.0
+iforest_benign_only,injection,0.943134100625,0.002
+knn_benign_only,injection,0.978725721875,0.00785
+lightgbm_binary,injection,0.99783114725,0.3364
+lightgbm_binary_windows,injection,0.9862732806250001,0.30575
+mahalanobis_all_classes (now),mitm,0.8723104375896699,0.0
+mahalanobis_benign_only,mitm,0.9644581348637017,0.0
+iforest_benign_only,mitm,0.970433694404591,0.010043041606886656
+knn_benign_only,mitm,0.9769649354375897,0.11477761836441894
+lightgbm_binary,mitm,0.9892202259684361,0.15781922525107603
+lightgbm_binary_windows,mitm,0.9139876972740316,0.16212338593974174
+mahalanobis_all_classes (now),password,0.885220945,0.0
+mahalanobis_benign_only,password,0.95583525575,0.0
+iforest_benign_only,password,0.95224470425,0.0
+knn_benign_only,password,0.938146388375,0.01225
+lightgbm_binary,password,0.9701200424999998,0.26245
+lightgbm_binary_windows,password,0.8942152148749999,0.0
+mahalanobis_all_classes (now),ransomware,0.6864863131313129,0.0
+mahalanobis_benign_only,ransomware,0.9676153535353534,0.0
+iforest_benign_only,ransomware,0.9798742424242424,0.0
+knn_benign_only,ransomware,0.9902781313131314,0.05555555555555555
+lightgbm_binary,ransomware,0.9929012373737371,0.025252525252525252
+lightgbm_binary_windows,ransomware,0.9437096717171717,0.022727272727272728
+mahalanobis_all_classes (now),xss,0.32180312775000003,0.0
+mahalanobis_benign_only,xss,0.9279634724999999,0.0
+iforest_benign_only,xss,0.90445382675,0.0
+knn_benign_only,xss,0.8725654639999999,0.0019
+lightgbm_binary,xss,0.76462409275,0.0103
+lightgbm_binary_windows,xss,0.8501798231250001,0.00455

@@ -14,13 +14,22 @@ paths:
 
 data:
   held_out_attack_family: "scanning" # Entire attack family held out from training, calibration, RAG, and prompts
+  # Ratios apply inside each attack episode (see scripts/02_preprocessing.py)
   train_ratio: 0.70
   val_ratio: 0.15
   test_ratio: 0.15
+  train_max_rows_per_class: 500000 # Cap for training only; val and test are never sampled
+  probe_min_ports: 100 # "Benign" TCP probes from a source touching this many ports are ambiguous
 
 features:
   window_sizes_seconds:
     - 60
+
+detection:
+  target_false_alarms_per_million: 1000 # Alarm budget on validation benign flows
+  lgbm_trees: 150
+  lgbm_learning_rate: 0.05
+  novelty_rows_per_class: 100000
 
 thresholds:
   anomaly_score_threshold: 0.5

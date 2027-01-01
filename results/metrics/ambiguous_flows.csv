@@ -1,0 +1,10 @@
+episode,benign,ambiguous
+Backdoor,119460,0
+ddos,5295582,3
+dos,113613,0
+injection,89832,0
+mitm,311790,0
+password,167601,0
+ransomware,29304,0
+scanning,8615968,7311640
+xss,335364,3
