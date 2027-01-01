@@ -1,0 +1,10 @@
+model,repeat,group_id,attempt,valid,latency_s,model_load_s,output_tokens,tokens_per_s,error
+qwen2.5:3b,1,fake-flood,1,True,110.277,79.813,167,39.9,
+qwen2.5:3b,1,fake-normal,1,True,1.997,0.006,152,81.5,
+qwen2.5:3b,1,fake-unclear,1,True,1.873,0.007,142,81.9,
+qwen2.5:3b,2,fake-flood,1,True,1.987,0.005,157,82.2,
+qwen2.5:3b,2,fake-normal,1,True,1.896,0.005,149,82.3,
+qwen2.5:3b,2,fake-unclear,1,True,1.918,0.006,150,81.5,
+qwen2.5:3b,3,fake-flood,1,True,1.999,0.007,157,81.3,
+qwen2.5:3b,3,fake-normal,1,True,1.895,0.005,149,81.6,
+qwen2.5:3b,3,fake-unclear,1,True,1.896,0.005,150,82.0,
